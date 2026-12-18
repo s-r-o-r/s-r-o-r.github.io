@@ -506,6 +506,35 @@
         row("Cotización original (Etapa 2)", "3.000,00 €");
         row("Cambio de alcance: ajuste por llegadas", "500,00 €");
         row("Nuevo total", "3.500,00 €", { bold: true, fill: true });
+        y += 8;
+
+        // ══════════════════ CAMBIO DE ALCANCE #2 ══════════════════
+        heading("Cambio de alcance #2 — dietas nocturnas por horas trabajadas", 40);
+        paragraph(
+            "Fuera de la cotización original. Solicitado el 18 de diciembre de 2026: se cuentan " +
+            "las horas reales trabajadas dentro de la franja nocturna (22:00 a 6:00 del día siguiente)."
+        );
+        sectionLabel("Regla de conteo");
+        row("Franja nocturna", "22:00 – 6:00");
+        row("Unidad de conteo", "Horas reales");
+        row("Ejemplo: de 22:00 a 23:00", "1 hora");
+        y += 6;
+        sectionLabel("Configuración");
+        row("Inicio y fin de la franja", "Editables");
+        row("Estados del tacógrafo que cuentan", "Configurables");
+        row("Ej.: conducción, disponibilidad, otros trabajos", "Uno o varios");
+        y += 6;
+        sectionLabel("Nuevo submenú");
+        row("Submenú «Dietas nocturnas»", "Nuevo");
+        row("Contenido", "Choferes y sus expediciones nocturnas");
+        row("Filtro de expediciones de plaza", "Solo plaza / excluir / todas");
+        row("Horas trabajadas en franja nocturna", "Por expedición y chofer");
+        row("Estados contabilizados", "Según ajustes");
+        y += 6;
+        sectionLabel("Importe");
+        row("Total vigente (con cambio #1)", "3.500,00 €");
+        row("Cambio de alcance: dietas nocturnas", "A definir");
+        row("Nuevo total", "A definir", { bold: true, fill: true });
 
         // ══════════════════ NUMERACIÓN DE PÁGINAS ══════════════════
         const totalPages = doc.internal.getNumberOfPages();
