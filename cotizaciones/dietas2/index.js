@@ -533,8 +533,8 @@
         y += 6;
         sectionLabel("Importe");
         row("Total vigente (con cambio #1)", "3.500,00 €");
-        row("Cambio de alcance: dietas nocturnas", "A definir");
-        row("Nuevo total", "A definir", { bold: true, fill: true });
+        row("Cambio de alcance: dietas nocturnas", "500,00 €");
+        row("Nuevo total", "4.000,00 €", { bold: true, fill: true });
 
         // ══════════════════ NUMERACIÓN DE PÁGINAS ══════════════════
         const totalPages = doc.internal.getNumberOfPages();
