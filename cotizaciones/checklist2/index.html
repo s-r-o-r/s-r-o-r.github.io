@@ -325,6 +325,96 @@ WHERE v.sMatricula = '5524-MVW';</pre>
             </div>
         </div>
 
+        <!-- ══════════ CAMBIO DE ALCANCE: SELECCIÓN DE VARIAS MATRÍCULAS ══════════ -->
+        <div class="scope-change reveal" id="cambio-alcance">
+            <div class="scope-change-head">
+                <span class="scope-change-badge">CAMBIO DE ALCANCE</span>
+                <span class="scope-change-date">Solicitado el 23 de diciembre, 2026</span>
+            </div>
+            <h3>Selección de varias matrículas en el checklist</h3>
+            <p class="scope-change-lead">
+                Fuera de la cotización original. El <b>chofer</b> y el <b>gestor</b> podrán elegir
+                varios vehículos a la vez y hacer sus checklists <b>uno detrás de otro</b>, sin volver
+                a la pantalla inicial entre uno y otro. En el panel administrativo se podrá ver qué
+                checklists se hicieron <b>juntos</b> (en una misma tanda).
+            </p>
+
+            <div class="scope-change-rules">
+                <div class="scope-rule-col">
+                    <p class="scope-rule-title">App del chofer</p>
+                    <ul>
+                        <li><span class="scope-code">☑</span> Marca varios vehículos asignados (tractora y remolques), pendientes o ya completados, y los inicia con «Hacer checklist»</li>
+                        <li><span class="scope-code">👁</span> Los completados conservan la opción de ver el checklist ya hecho</li>
+                        <li><span class="scope-code">⊘</span> Los vehículos sin preguntas configuradas no se pueden seleccionar</li>
+                    </ul>
+                </div>
+                <div class="scope-rule-col">
+                    <p class="scope-rule-title">App del gestor</p>
+                    <ul>
+                        <li><span class="scope-code">+</span> Busca y suma varias matrículas a una lista antes de empezar</li>
+                        <li><span class="scope-code">✕</span> Quita las que no correspondan</li>
+                        <li><span class="scope-code">⌂</span> Un solo almacén, aplicado a todos los checklists de la tanda</li>
+                    </ul>
+                </div>
+                <div class="scope-rule-col">
+                    <p class="scope-rule-title">Checklists encadenados</p>
+                    <ul>
+                        <li><span class="scope-code">→</span> Al terminar un vehículo pasa directo al siguiente; al terminar el último, vuelve a la pantalla inicial</li>
+                        <li><span class="scope-code">1:1</span> Cada vehículo mantiene su propio checklist: respuestas, fotos, incidencias y avisos, igual que hoy</li>
+                        <li><span class="scope-code">⏸</span> Si se cierra la app a mitad de la tanda, los que faltaban siguen como pendientes</li>
+                        <li><span class="scope-code">2/3</span> Cabecera con la matrícula y la posición en la tanda (ej.: R-0029-BBF · Vehículo 2 de 3)</li>
+                    </ul>
+                </div>
+                <div class="scope-rule-col">
+                    <p class="scope-rule-title">Sistema y panel</p>
+                    <ul>
+                        <li><span class="scope-code">⛁</span> Se registra qué checklists se iniciaron juntos; los anteriores y los de un solo vehículo no se ven afectados</li>
+                        <li><span class="scope-code">▌</span> Grid de revisiones: franja del mismo color para las filas de una misma tanda</li>
+                        <li><span class="scope-code">Tanda</span> Nueva columna (ej.: Tanda · 2/3): ordenable, filtrable, guardable en vistas y exportable a Excel</li>
+                        <li><span class="scope-code">ℹ</span> La leyenda de la grid explica la marca</li>
+                    </ul>
+                </div>
+            </div>
+
+            <p class="scope-mock-title">Maqueta propuesta (datos ficticios)</p>
+            <div class="scope-mocks">
+                <figure class="scope-mock">
+                    <a href="img/maqueta-chofer.png" target="_blank" rel="noopener">
+                        <img src="img/maqueta-chofer.png" alt="Maqueta de la app del chofer: selección de varios vehículos, cabecera con matrícula y posición en la tanda, y paso al siguiente vehículo" loading="lazy" width="1820" height="1120">
+                    </a>
+                    <figcaption><b>App chofer</b> · elegir los vehículos, responder con la matrícula siempre visible, «Completar y seguir» y paso al siguiente vehículo.</figcaption>
+                </figure>
+                <figure class="scope-mock">
+                    <a href="img/maqueta-gestor.png" target="_blank" rel="noopener">
+                        <img src="img/maqueta-gestor.png" alt="Maqueta de la app del gestor: búsqueda y suma de matrículas, confirmación de la tanda con un solo almacén y resumen final" loading="lazy" width="1820" height="1120">
+                    </a>
+                    <figcaption><b>App gestor</b> · buscar e ir sumando matrículas con un solo almacén, confirmar la tanda, responder y resumen al terminar.</figcaption>
+                </figure>
+                <figure class="scope-mock">
+                    <a href="img/maqueta-grid.png" target="_blank" rel="noopener">
+                        <img src="img/maqueta-grid.png" alt="Maqueta de la grid de revisiones con la franja de color por tanda y la nueva columna Tanda" loading="lazy" width="2060" height="960">
+                    </a>
+                    <figcaption><b>Panel · Grid de revisiones</b> · franja de color por tanda y nueva columna «Tanda» (ej.: Tanda · 2/3).</figcaption>
+                </figure>
+            </div>
+
+            <div class="scope-change-out">
+                <b>Condiciones y alcance:</b>
+                <ul>
+                    <li>Choferes y gestores deberán actualizar la app para usar la selección múltiple; mientras tanto, la versión actual sigue funcionando con normalidad.</li>
+                    <li>La publicación en las tiendas depende de los tiempos de revisión de Apple y Google.</li>
+                    <li><b>No incluye:</b> responder un único checklist que se aplique a varios vehículos a la vez; recordar la tanda si se cierra la app; mostrar la marca de tanda en otras pantallas del panel (lista de inspecciones o dashboard).</li>
+                </ul>
+            </div>
+
+            <div class="scope-change-price">
+                <div class="scope-price-row scope-price-add">
+                    <span>Cambio de alcance: selección de varias matrículas</span>
+                    <span>+ 300 €</span>
+                </div>
+            </div>
+        </div>
+
         <div class="quote-actions">
             <button type="button" class="btn btn-ghost" id="btnExportPdf">▤ Ver cotización en PDF</button>
             <button type="button" class="btn btn-ghost" id="btnViewRequest">📄 Ver solicitud</button>
