@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard · Control Tower — Cotización de actualización</title>
+    <meta name="description" content="Cotización de la actualización del Dashboard de Control Tower: todos los servicios, filtros por fecha y país de destino, y colores de llegada en tiempo o tarde.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ROR Control Tower · Servisofts">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:url" content="https://s-r-o-r.github.io/cotizaciones/dashboard/">
+    <meta property="og:title" content="Dashboard · Control Tower — Cotización de actualización">
+    <meta property="og:description" content="Todos los servicios del día, filtros por fecha y país de destino, y colores de llegada en tiempo o tarde.">
+    <meta property="og:image" content="https://s-r-o-r.github.io/assets/og/og-cotizaciones.jpg">
+    <meta property="og:image:secure_url" content="https://s-r-o-r.github.io/assets/og/og-cotizaciones.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Dashboard · Control Tower — Cotización de actualización">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Dashboard · Control Tower — Cotización de actualización">
+    <meta name="twitter:description" content="Todos los servicios del día, filtros por fecha y país de destino, y colores de llegada en tiempo o tarde.">
+    <meta name="twitter:image" content="https://s-r-o-r.github.io/assets/og/og-cotizaciones.jpg">
+    <link rel="canonical" href="https://s-r-o-r.github.io/cotizaciones/dashboard/">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ══════════════════ FONDO GLOBAL ══════════════════ -->
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+    <!-- ══════════════════ NAV ══════════════════ -->
+    <nav class="nav">
+        <div class="nav-inner">
+            <a class="brand" href="#top">
+                <span class="brand-dot"></span>
+                <span class="brand-name">DASHBOARD <b>CONTROL TOWER</b></span>
+            </a>
+            <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="nav-links" id="navLinks">
+                <a href="../../">Inicio</a>
+                <a href="../">Cotizaciones</a>
+                <a href="#alcance">Qué incluye</a>
+                <a href="#maqueta">Cómo quedará</a>
+                <a href="#cotizacion">Inversión</a>
+            </div>
+            <span class="nav-badge">cotización · dashboard</span>
+        </div>
+    </nav>
+
+    <!-- ══════════════════ HERO ══════════════════ -->
+    <header class="hero" id="top">
+        <p class="hero-kicker">DASHBOARD · CONTROL TOWER · COTIZACIÓN</p>
+        <h1 class="hero-title">
+            Todos los servicios del día,<br>
+            <span class="grad">en tiempo o tarde</span>,<br>
+            de un vistazo.
+        </h1>
+        <p class="hero-sub">
+            Esta propuesta recoge los ajustes solicitados para el <b>Dashboard</b>: ver todos los
+            servicios del día, filtrarlos por <b>fecha</b> y <b>país</b>, e identificar por
+            <b>color</b> cuáles llegan en tiempo y cuáles llegan tarde.
+        </p>
+        <p class="hero-sub" style="font-size: 0.9rem;">
+            Cliente: <b>R.O.R. Operador de Transportes, S.L.</b> · A la atención de <b>Dani</b> ·
+            Preparado por <b>Servisofts</b>
+        </p>
+
+        <div class="hero-cta">
+            <a class="btn btn-primary" href="#alcance">Ver qué incluye</a>
+            <a class="btn btn-ghost" href="#cotizacion">Ver inversión y plazo</a>
+        </div>
+
+        <div class="hero-stats">
+            <div class="stat"><b data-count="5">0</b><span>ajustes incluidos</span></div>
+            <div class="stat"><b data-count="5">0</b><span>colores de ruta</span></div>
+            <div class="stat"><b data-count="6">0</b><span>días laborables como máximo</span></div>
+            <div class="stat"><b data-count="300">0</b><span>€ · impuestos no incluidos</span></div>
+        </div>
+    </header>
+
+    <main>
+
+    <!-- ══════════════════ QUÉ INCLUYE ══════════════════ -->
+    <section class="section" id="alcance">
+        <p class="section-kicker">01 · QUÉ INCLUYE</p>
+        <h2 class="section-title">Cinco ajustes sobre el Dashboard actual</h2>
+        <p class="section-lead">
+            El mapa sigue siendo el mismo de hoy (Google Maps); cambia qué servicios se muestran,
+            cómo se filtran y cómo se lee su estado de llegada.
+        </p>
+
+        <div class="scope-list">
+            <article class="scope-card reveal" style="--accent: var(--cyan)">
+                <div class="scope-card-head">
+                    <div class="card-icon cyan">1</div>
+                    <h3>Todos los servicios</h3>
+                </div>
+                <ul class="scope-list-items">
+                    <li>El Dashboard mostrará los servicios <b>con y sin rastreo</b> del vehículo.</li>
+                    <li><b>Sin duplicar</b> los que se dividen en varias expediciones.</li>
+                </ul>
+            </article>
+
+            <article class="scope-card reveal" style="--accent: var(--violet)">
+                <div class="scope-card-head">
+                    <div class="card-icon violet">2</div>
+                    <h3>Fecha de inicio y fin</h3>
+                </div>
+                <ul class="scope-list-items">
+                    <li>Filtro por <b>fecha prevista de descarga</b>.</li>
+                    <li>Al entrar mostrará los servicios de <b>hoy</b>, y se podrá cambiar el periodo.</li>
+                </ul>
+            </article>
+
+            <article class="scope-card reveal" style="--accent: var(--green)">
+                <div class="scope-card-head">
+                    <div class="card-icon green">3</div>
+                    <h3>País de destino</h3>
+                </div>
+                <ul class="scope-list-items">
+                    <li>Filtro para ver solo los servicios con destino a un <b>país</b>.</li>
+                </ul>
+            </article>
+
+            <article class="scope-card reveal" style="--accent: var(--red)">
+                <div class="scope-card-head">
+                    <div class="card-icon red">4</div>
+                    <h3>Colores de las rutas</h3>
+                </div>
+                <ul class="route-legend">
+                    <li><span class="route-swatch blue"></span><span><b>Azul llamativo:</b> Transvero / Iatrans, en tiempo</span></li>
+                    <li><span class="route-swatch blue-l"></span><span><b>Azul claro:</b> otros transportistas, en tiempo</span></li>
+                    <li><span class="route-swatch red"></span><span><b>Rojo llamativo:</b> Transvero / Iatrans, llegan tarde</span></li>
+                    <li><span class="route-swatch red-l"></span><span><b>Rojo claro:</b> otros transportistas, llegan tarde</span></li>
+                    <li><span class="route-swatch gray"></span><span><b>Gris:</b> sin información de llegada</span></li>
+                </ul>
+            </article>
+
+            <article class="scope-card reveal" style="--accent: var(--amber)">
+                <div class="scope-card-head">
+                    <div class="card-icon amber">5</div>
+                    <h3>Leyenda y tarjetas</h3>
+                </div>
+                <ul class="scope-list-items">
+                    <li><b>Leyenda</b> con el número de servicios de cada color.</li>
+                    <li>Nuevo diseño de las <b>tarjetas laterales</b>, con el estado y la llegada estimada a la vista.</li>
+                </ul>
+            </article>
+        </div>
+    </section>
+
+    <!-- ══════════════════ MAQUETA ══════════════════ -->
+    <section class="section section-wide" id="maqueta">
+        <p class="section-kicker">02 · CÓMO QUEDARÁ</p>
+        <h2 class="section-title">Propuesta de diseño</h2>
+        <p class="section-lead">
+            Maqueta con datos de ejemplo. La versión final usará <b>Google Maps</b>, como ahora.
+        </p>
+
+        <div class="scope-mocks">
+            <figure class="scope-mock reveal">
+                <a href="img/maqueta-dashboard.png" target="_blank" rel="noopener">
+                    <img src="img/maqueta-dashboard.png" alt="Maqueta del Dashboard: filtros de fecha de descarga y país de destino, tarjetas laterales con estado y llegada estimada, rutas coloreadas en el mapa y leyenda con el número de servicios por color" loading="lazy" width="3200" height="1800">
+                </a>
+                <figcaption><b>Dashboard</b> · filtros «Descarga desde / hasta» y «País destino», tarjetas con el estado (En tiempo, Tarde, Sin información) y leyenda «Estado de llegada» con el total por color.</figcaption>
+            </figure>
+        </div>
+
+        <p class="scope-note" style="--accent: var(--amber);">
+            <b>Servicios sin información de llegada:</b> hoy, cerca del <b>93 %</b> de los servicios
+            de otros transportistas no tiene hora estimada de llegada, porque sus vehículos no están
+            conectados al sistema de GPS. Se mostrarán en <b>gris</b>, por lo que al principio se
+            verán pocas rutas en azul claro o rojo claro.
+        </p>
+    </section>
+
+    <!-- ══════════════════ COTIZACIÓN ══════════════════ -->
+    <section class="section" id="cotizacion">
+        <p class="section-kicker">03 · PROPUESTA ECONÓMICA</p>
+        <h2 class="section-title">Inversión y plazo</h2>
+        <p class="section-lead">
+            Precio cerrado para la actualización completa descrita arriba.
+        </p>
+
+        <div class="quote-grid">
+            <div class="quote-card reveal">
+                <p class="quote-card-kicker">Precio total de la actualización</p>
+                <div class="quote-price">300 €</div>
+                <div class="quote-start" style="text-align: left;">Impuestos no incluidos</div>
+            </div>
+
+            <div class="quote-card reveal">
+                <p class="quote-card-kicker">Plazo estimado</p>
+                <div class="quote-phase">
+                    <span class="quote-phase-badge cyan">4–6 días</span>
+                    <div>
+                        <h4>Desarrollo y entrega</h4>
+                        <p>Días laborables desde la aprobación de esta cotización y la confirmación
+                        de los puntos de abajo.</p>
+                    </div>
+                </div>
+                <div class="quote-total">Total: <b>4 a 6 días laborables</b></div>
+            </div>
+        </div>
+
+        <h3 class="group-title amber-t" style="margin-top: 36px;">Puntos por confirmar</h3>
+        <ol class="confirm-list">
+            <li>¿Se muestran también los servicios ya descargados y los que aún no tienen tractora?</li>
+            <li>¿A partir de cuántos minutos se considera que un servicio llega tarde?</li>
+        </ol>
+
+        <div class="quote-actions">
+            <button type="button" class="btn btn-ghost" id="btnExportPdf">▤ Ver cotización en PDF</button>
+        </div>
+    </section>
+
+    <!-- ══════════════════ CIERRE ══════════════════ -->
+    <section class="section closing">
+        <div class="closing-box reveal">
+            <h2>El resultado esperado</h2>
+            <p>
+                Al abrir el Dashboard, la Control Tower verá <b>todos los servicios del día</b> en el
+                mapa, podrá acotarlos por <b>fecha de descarga</b> y <b>país de destino</b>, y sabrá
+                por el color de cada ruta cuáles llegan <b>en tiempo</b> y cuáles <b>tarde</b>.
+            </p>
+            <p class="closing-sign">Pendiente de aprobación y de confirmar los dos puntos abiertos.</p>
+        </div>
+    </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <span class="brand"><span class="brand-dot"></span> <b>DASHBOARD · CONTROL TOWER</b></span>
+            <span>Cotización para <a href="https://rorlogistico.com" target="_blank" rel="noopener">rorlogistico.com</a></span>
+            <a href="https://servisofts.com" target="_blank" rel="noopener">servisofts.com</a>
+        </div>
+    </footer>
+
+    <!-- ══════════════════ MODAL PDF ══════════════════ -->
+    <div class="pdf-modal" id="pdfModal" aria-hidden="true">
+        <div class="pdf-modal-backdrop" id="pdfModalBackdrop"></div>
+        <div class="pdf-modal-panel">
+            <div class="pdf-modal-header">
+                <span>Cotización · Dashboard de Control Tower</span>
+                <div class="pdf-modal-actions">
+                    <button type="button" class="btn btn-ghost btn-sm" id="btnDownloadPdf">⭳ Descargar</button>
+                    <button type="button" class="pdf-modal-close" id="btnClosePdf" aria-label="Cerrar vista previa">✕</button>
+                </div>
+            </div>
+            <iframe id="pdfFrame" class="pdf-modal-frame" title="Vista previa de la cotización en PDF"></iframe>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
